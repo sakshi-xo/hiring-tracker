@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Role__c</fullName>
+    <label>Role</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Business Analyst,</fullName>
+                <default>false</default>
+                <label>Business Analyst,</label>
+            </value>
+            <value>
+                <fullName>Customer Support,</fullName>
+                <default>false</default>
+                <label>Customer Support,</label>
+            </value>
+            <value>
+                <fullName>Frontend Developer,</fullName>
+                <default>false</default>
+                <label>Frontend Developer,</label>
+            </value>
+            <value>
+                <fullName>Product Management</fullName>
+                <default>false</default>
+                <label>Product Management</label>
+            </value>
+            <value>
+                <fullName>QA Analyst,</fullName>
+                <default>false</default>
+                <label>QA Analyst,</label>
+            </value>
+            <value>
+                <fullName>Software Developer,</fullName>
+                <default>false</default>
+                <label>Software Developer,</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
